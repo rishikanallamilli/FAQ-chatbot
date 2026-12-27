@@ -27,4 +27,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: YOUR_DOCKERHUB_USERNAME/faq-chatbot:latest      
+          tags: rishikanallamilli2686/myfirstchatbot:latest      
